@@ -1,0 +1,13 @@
+mappings:
+  - match: airflow.*.*.*
+    name: airflow_$1_$2_$3
+    labels:
+      dag_id: "$1"
+      task_id: "$2"
+      status: "$3"
+  - match: airflow.dag_processing.last_runtime.*
+    name: airflow_dag_processing_last_runtime
+    labels:
+      dag_file: "$1"
+  - match: airflow.*
+    name: airflow_$1

@@ -1,0 +1,10 @@
+apache-airflow-providers-google
+google-cloud-storage
+google-cloud-bigquery
+sodapy
+pandas
+pyarrow
+chromadb 
+chonkie 
+langchain 
+torch
